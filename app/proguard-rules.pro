@@ -1,0 +1,3 @@
+-keep class com.lumenscan.app.data.db.** { *; }
+-dontwarn com.google.mlkit.**
+-keepclassmembers class * extends androidx.room.RoomDatabase { <init>(); }
